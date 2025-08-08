@@ -1,0 +1,6 @@
+[submodule "youtube-transcriber"]
+	path = youtube-transcriber
+	url = git@github.com:MarkShawn2020/youtube-transcriber.git
+[submodule "tencent-meeting-transcriber"]
+	path = tencent-meeting-transcriber
+	url = git@github.com:MarkShawn2020/tencent-meeting-transcriber.git
